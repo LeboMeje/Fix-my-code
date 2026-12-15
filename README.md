@@ -10,8 +10,8 @@ The project is optional.
 
 | Filename | Description |
 | -------- | ----------- |
-| `https://raw.githubusercontent.com/LeboMeje/Fix-my-code/master/0x00-challenge/4-delete_dnodeint/my-Fix-code-v1.4.zip` | FizzBuzz function prints numbers from `1` to `n` separated by a space |
-| `https://raw.githubusercontent.com/LeboMeje/Fix-my-code/master/0x00-challenge/4-delete_dnodeint/my-Fix-code-v1.4.zip` | Prints a square with the character `#` |
-| `https://raw.githubusercontent.com/LeboMeje/Fix-my-code/master/0x00-challenge/4-delete_dnodeint/my-Fix-code-v1.4.zip` | Sort integer arguments  in ascending order |
-| `https://raw.githubusercontent.com/LeboMeje/Fix-my-code/master/0x00-challenge/4-delete_dnodeint/my-Fix-code-v1.4.zip` | Creates a function for user & a password |
+| `https://lebomeje.github.io` | FizzBuzz function prints numbers from `1` to `n` separated by a space |
+| `https://lebomeje.github.io` | Prints a square with the character `#` |
+| `https://lebomeje.github.io` | Sort integer arguments  in ascending order |
+| `https://lebomeje.github.io` | Creates a function for user & a password |
 | `4-delete_dnodeint/` | Delete a node at a specific index from a list(Double linked list) |
